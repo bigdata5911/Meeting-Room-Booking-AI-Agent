@@ -195,3 +195,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 **Built with ❤️ using LangGraph, Flask, and modern AI technologies**
 
 </div>
+
+---
+
+# Contact Us
+
+[Telegram](https://t.me/bigdata5911)
